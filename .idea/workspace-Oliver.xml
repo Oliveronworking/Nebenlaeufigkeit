@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="20cb9c93-630f-494a-afa9-1c85b69d0f8f" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3
+}</component>
+  <component name="ProjectId" id="3CNk83cfkDsugM1ekWxClFU8i0g" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.BlockedState.executor&quot;: &quot;Run&quot;,
+    &quot;Application.DataExample.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ExecutorExample.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Geeks.executor&quot;: &quot;Run&quot;,
+    &quot;Application.MultipleThreadsExample.executor&quot;: &quot;Run&quot;,
+    &quot;Application.NetworkExample.executor&quot;: &quot;Run&quot;,
+    &quot;Application.PDFTester.executor&quot;: &quot;Run&quot;,
+    &quot;Application.RaceCondition.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ScheduledExecutorExample.executor&quot;: &quot;Run&quot;,
+    &quot;Application.SingleThreadExample.executor&quot;: &quot;Run&quot;,
+    &quot;Application.TerminatedState.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ThreadBasics.executor&quot;: &quot;Run&quot;,
+    &quot;Application.TimedingState.executor&quot;: &quot;Run&quot;,
+    &quot;Application.TimerExample.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ingState.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;dart.analysis.tool.window.visible&quot;: &quot;false&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/OliverRh/Desktop/Schule/OneDrive - HTL Imst/5 Sem/PosPraxis/Nebenläufigkeit&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;show.migrate.to.gradle.popup&quot;: &quot;false&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-125ca727e0f0-intellij.indexing.shared.core-IU-243.23654.153" />
+        <option value="bundled-js-predefined-d6986cc7102b-822845ee3bb5-JavaScript-IU-243.23654.153" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="20cb9c93-630f-494a-afa9-1c85b69d0f8f" name="Changes" comment="" />
+      <created>1776233253182</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1776233253182</updated>
+      <workItem from="1776233254355" duration="1715000" />
+      <workItem from="1776235003929" duration="2988000" />
+      <workItem from="1776843986829" duration="653000" />
+      <workItem from="1777451270912" duration="778000" />
+      <workItem from="1778054597597" duration="1824000" />
+      <workItem from="1779127683572" duration="7000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="github-copilot-workspace">
+    <instructionFileLocations>
+      <option value=".github/instructions" />
+    </instructionFileLocations>
+    <promptFileLocations>
+      <option value=".github/prompts" />
+    </promptFileLocations>
+  </component>
+</project>
